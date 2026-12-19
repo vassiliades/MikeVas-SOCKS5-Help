@@ -6,7 +6,7 @@
 <li>Save and organize selected tabs/groups as local Workspaces. Installation or browser startup opens nothing automatically.</li>
 <li>Open a Workspace from the toolbar popup. The first tab of each group, the first ungrouped tab and pinned tabs load at once; the others load in the background one at a time, or as soon as you select them. A Workspace that is already open is shown instead of opened again.</li>
 <li>If you closed a Workspace window without saving, the popup offers its changes with Save and Discard.</li>
-<li><strong>Recently closed</strong> in the popup lists the newest tabs closed in the open Workspace window: three at first, up to 10 with <strong>Show all</strong>. A click on a tab puts it back in its position and group. The list is kept until the browser closes.</li>
+<li><strong>Recently closed</strong> in the popup keeps the newest 10 tabs closed in the open Workspace window. The list is closed until you click its title. A click on a tab puts it back in its position and group. The list is kept until the browser closes.</li>
 </ol>
 <h2>Synchronize between browsers</h2>
 <ol>
@@ -14,7 +14,8 @@
 <li>The first time in a browser, import the shared file or use Check changes → Review actions → Apply.</li>
 <li>From then on, changes made on one side only (additions and edits) are synchronized by themselves when the toolbar popup opens.</li>
 <li><strong>Connect → Settings → Workspaces → Sync all browsers</strong> does the same in every open browser at once, in both directions, and lists what each one received and sent.</li>
-<li>Conflicts, deletions and order changes are never decided automatically. The browser says it <em>has changes that need a decision</em>; open its Settings → Sync → Review, inspect them, then Apply and confirm.</li>
+<li>The order of the Workspace list is the order of the shared file. Change it in one browser (Settings → Change order) and it reaches the others; if it changed on both sides, the file's order is kept.</li>
+<li>Conflicts and deletions are never decided automatically. The browser says it <em>has changes that need a decision</em>; open its Settings → Sync → Review, inspect them, then Apply and confirm.</li>
 </ol>
 <p><em>Review changes before opening another Workspace</em> is a separate review preference in Connect Settings → Workspaces.</p>
 <p>Local browser storage, the configured shared file and a cloud provider's delivery are separate layers. File checks passed confirms local file access/validation. It does not prove upload or reception on another computer. Native Connected is not a sync completion.</p>
@@ -28,7 +29,7 @@
 <h2>Ελληνικά</h2>
 <p>Αποθήκευσε τα tabs/groups τοπικά και άνοιξέ τα από το popup. Οι πρώτες καρτέλες φορτώνουν αμέσως και οι υπόλοιπες μία-μία στο παρασκήνιο. Αν έκλεισες παράθυρο Workspace χωρίς αποθήκευση, το popup προσφέρει τις αλλαγές με Save και Discard. Το <strong>Recently closed</strong> δείχνει τις 3 τελευταίες κλειστές καρτέλες, και έως 10 με <strong>Show all</strong>. Με ένα κλικ η καρτέλα ανοίγει ξανά στη θέση της.</p>
 <p>Στο Settings → Open MikeVas Connect → Workspaces διάλεξε το κοινό αρχείο και αποθήκευσε τις κοινές ρυθμίσεις. Η εμφάνιση παραμένει τοπική ανά browser profile. Την πρώτη φορά σε έναν browser κάνε εισαγωγή του κοινού αρχείου ή Check changes → Review actions → Apply.</p>
-<p>Μετά, οι αλλαγές που έγιναν μόνο στη μία πλευρά (προσθήκες και διορθώσεις) συγχρονίζονται μόνες τους όταν ανοίγει το popup. Το <strong>Connect → Settings → Workspaces → Sync all browsers</strong> κάνει το ίδιο σε όλους τους ανοιχτούς browsers μαζί και δείχνει τι έλαβε και τι έστειλε ο καθένας. Συγκρούσεις, διαγραφές και αλλαγές σειράς δεν αποφασίζονται ποτέ αυτόματα· περιμένουν στο Settings → Sync → Review του συγκεκριμένου browser.</p>
+<p>Μετά, οι αλλαγές που έγιναν μόνο στη μία πλευρά (προσθήκες και διορθώσεις) συγχρονίζονται μόνες τους όταν ανοίγει το popup. Το <strong>Connect → Settings → Workspaces → Sync all browsers</strong> κάνει το ίδιο σε όλους τους ανοιχτούς browsers μαζί και δείχνει τι έλαβε και τι έστειλε ο καθένας. Η σειρά της λίστας είναι η σειρά του κοινού αρχείου: την αλλάζεις σε έναν browser και περνά στους υπόλοιπους· αν άλλαξε και στις δύο πλευρές, μένει η σειρά του αρχείου. Συγκρούσεις και διαγραφές δεν αποφασίζονται ποτέ αυτόματα· περιμένουν στο Settings → Sync → Review του συγκεκριμένου browser.</p>
 <p>Το File checks passed δεν αποδεικνύει cloud upload ή παραλαβή από άλλο υπολογιστή. Σε αβέβαιο αποτέλεσμα έλεγξε το pending operation πριν ξαναγράψεις και μη διαγράφεις locks λόγω ηλικίας.</p>
 <p>Το πρόσθετο ενημερώνεται μόνο του, μετά το Connect. Το <strong>Connect → Updates → Update all browsers</strong> το ζητά αμέσως από κάθε ανοιχτό browser· στον Firefox χρειάζεται μενού → Add-ons and themes → ⚙ → Check for Updates.</p>
 <p>Δεν χρειάζεται ανοικτός Manager ούτε δεύτερο token. Μην ανεβάζεις ιδιωτικά URLs, τίτλους ή workspace snapshots σε αναφορές.</p>
